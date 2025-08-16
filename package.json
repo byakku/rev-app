@@ -1,0 +1,26 @@
+{
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "jest": "^30.0.5"
+  },
+    "scripts": {
+      "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+      "test:watch": "jest --watch",
+      "test:coverage": "jest --coverage"
+  },
+  "jest": {
+      "transformIgnorePatterns": [
+      "node_modules/(?!@ngrx|(?!deck.gl)|ng-dynamic)"
+    ],
+    "transform": {},
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/__tests__/**/*.js",
+      "**/*.test.js",
+      "**/*.spec.js"
+    ]
+  }
+}

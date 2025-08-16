@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  hello-revolut:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hello-revolut
+    ports:
+      - "3000:3000"
